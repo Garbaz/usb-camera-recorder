@@ -1,0 +1,1 @@
+- New app icon that shows a USB camera
